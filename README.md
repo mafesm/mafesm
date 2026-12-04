@@ -38,19 +38,10 @@ Estudante de Ciência da Computação (UNIFESP) e Bacharela em Ciência e Tecnol
 
 ---
 
-### Estatísticas do GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mafesm&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mafesm&layout=compact&langs_count=7&theme=dark"/>
-</div>
-
----
-
 ### Contato
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/maria-fernanda-sm)
-- 📫 **E-mail:** mafesm@outlook.com.br
+- [LinkedIn](https://www.linkedin.com/in/maria-fernanda-sm)
+- **E-mail:** mafesm@outlook.com.br
 
 ---
 *"Trate a complexidade com simplicidade."*
